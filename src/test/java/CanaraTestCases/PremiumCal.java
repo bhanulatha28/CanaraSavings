@@ -17,14 +17,14 @@ public class PremiumCal {
 
     // ---------- Locators ----------
     By mobileField = By.cssSelector("#outlined-basic");
-    By proceedBtn = By.cssSelector("button");
+    By proceedBtn = By.xpath("//*[@id=\"root\"]/div/div/div/div/div[1]/div[2]/div[2]/div/button/div");
     By otpField = By.cssSelector("#outlined-basic");
-    By verifyDetailsBtn = By.xpath("//button[text()='Verify Details']");
+    By verifyDetailsBtn = By.xpath("//*[@id=\"root\"]/div/div/div/div/div[1]/div[2]/div[2]/div[2]/div[2]/button/div[2]");
     By savingsPlanBtn = By.xpath("//div[contains(text(),'Savings Plan')]");
     By firstName = By.cssSelector("input[id=':r4:']");
     By middleName = By.cssSelector("input[id=':r5:']");
     By lastName = By.cssSelector("input[id=':r6:']");
-    By dob = By.cssSelector("input[id=':r7:']");
+    By dob = By.xpath("//*[@id=\":r7:\"]");
     By annualIncome = By.cssSelector("input[id=':r9:']");
     By email = By.cssSelector("input[id=':rc:']");
     By maritalStatusDropdown = By.xpath("//label[contains(text(),'Marital Status')]/following::div[1]");
@@ -33,7 +33,7 @@ public class PremiumCal {
     By investmentGoalDropdown = By.xpath("//label[contains(text(),'Investment Goal')]/following::div[1]");
     By riskAppetiteDropdown = By.xpath("//label[contains(text(),'Risk Appetite')]/following::div[1]");
     By genderRadio = By.cssSelector("input[value='G002']");
-    By proceedBtnAfterForm = By.xpath("//button[contains(text(),'Proceed')]");
+    By proceedBtnAfterForm = By.xpath("//*[@id=\"root\"]/div/div/div/div/div/div/div[2]/div[3]/div/button/div");
     By hideVariantsBtn = By.xpath("//div[contains(text(),'Hide variants')]");
     By viewDetailsBtn = By.xpath("//button[contains(text(),'View Details')]");
 
@@ -93,7 +93,11 @@ public class PremiumCal {
             driver.findElement(firstName).sendKeys(fname);
             driver.findElement(middleName).sendKeys(mname);
             driver.findElement(lastName).sendKeys(lname);
-            driver.findElement(dob).sendKeys(dobValue);
+            WebElement dobField=driver.findElement(dob);
+            dobField.click();
+            dobField.sendKeys(dobValue);
+           
+            Thread.sleep(2000);
             driver.findElement(annualIncome).sendKeys(annualInc);
             driver.findElement(email).sendKeys(emailVal);
 
