@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-03T12:59:23 IST" name="Default suite" finished-at="2025-11-03T13:00:27 IST" duration-ms="64257">
+  <suite started-at="2025-11-18T15:57:23 IST" name="Default suite" finished-at="2025-11-18T15:58:17 IST" duration-ms="53712">
     <groups>
     </groups>
-    <test started-at="2025-11-03T12:59:23 IST" name="Default test" finished-at="2025-11-03T13:00:27 IST" duration-ms="64257">
-      <class name="CanaraTestCases.PremiumCal">
-        <test-method is-config="true" signature="setup()[pri:0, instance:CanaraTestCases.PremiumCal@52851b44]" started-at="2025-11-03T12:59:23 IST" name="setup" finished-at="2025-11-03T12:59:25 IST" duration-ms="1811" status="PASS">
+    <test started-at="2025-11-18T15:57:23 IST" name="Default test" finished-at="2025-11-18T15:58:17 IST" duration-ms="53712">
+      <class name="CanaraTestCases.Guranteed_income">
+        <test-method is-config="true" signature="setup()[pri:0, instance:CanaraTestCases.Guranteed_income@52851b44]" started-at="2025-11-18T15:57:23 IST" name="setup" finished-at="2025-11-18T15:57:25 IST" duration-ms="1851" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="premiumCalculationTest()[pri:0, instance:CanaraTestCases.PremiumCal@52851b44]" started-at="2025-11-03T12:59:25 IST" name="premiumCalculationTest" finished-at="2025-11-03T13:00:27 IST" duration-ms="62333" status="PASS">
+        <test-method signature="premiumCalculationTest()[pri:0, instance:CanaraTestCases.Guranteed_income@52851b44]" started-at="2025-11-18T15:57:25 IST" name="premiumCalculationTest" finished-at="2025-11-18T15:58:17 IST" duration-ms="51809" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- premiumCalculationTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:CanaraTestCases.PremiumCal@52851b44]" started-at="2025-11-03T13:00:27 IST" name="tearDown" finished-at="2025-11-03T13:00:27 IST" duration-ms="85" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:CanaraTestCases.Guranteed_income@52851b44]" started-at="2025-11-18T15:58:17 IST" name="tearDown" finished-at="2025-11-18T15:58:17 IST" duration-ms="18" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- CanaraTestCases.PremiumCal -->
+      </class> <!-- CanaraTestCases.Guranteed_income -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
